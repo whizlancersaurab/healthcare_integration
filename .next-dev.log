@@ -1,0 +1,55 @@
+
+> my-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.4:3000
+- Environments: .env.local
+
+✓ Starting...
+✓ Ready in 706ms
+ GET /resources 200 in 1076ms (compile: 195ms, render: 881ms)
+ GET / 200 in 578ms (compile: 40ms, render: 538ms)
+ GET /pricing 200 in 406ms (compile: 381ms, generate-params: 346ms, render: 25ms)
+ GET /pricing 200 in 26ms (compile: 7ms, generate-params: 4ms, render: 19ms)
+ GET /professional-services 200 in 30ms (compile: 7ms, generate-params: 4ms, render: 23ms)
+ GET / 200 in 717ms (compile: 4ms, render: 713ms)
+ GET /our-method 200 in 27ms (compile: 8ms, generate-params: 4ms, render: 19ms)
+ GET /contact 200 in 68ms (compile: 51ms, render: 17ms)
+ GET / 200 in 1009ms (compile: 3ms, render: 1006ms)
+ GET /resources 200 in 376ms (compile: 3ms, render: 373ms)
+ GET / 200 in 368ms (compile: 4ms, render: 364ms)
+ GET / 200 in 338ms (compile: 74ms, render: 264ms)
+ GET / 200 in 178ms (compile: 1805µs, render: 176ms)
+ GET / 200 in 135ms (compile: 2ms, render: 132ms)
+ GET / 200 in 86ms (compile: 2ms, render: 84ms)
+ GET / 200 in 276ms (compile: 61ms, render: 215ms)
+ GET / 200 in 164ms (compile: 1701µs, render: 163ms)
+ GET / 200 in 122ms (compile: 1697µs, render: 120ms)
+ GET / 200 in 79ms (compile: 2ms, render: 77ms)
+ GET / 200 in 310ms (compile: 58ms, render: 252ms)
+ GET / 200 in 192ms (compile: 3ms, render: 189ms)
+ GET / 200 in 127ms (compile: 1711µs, render: 125ms)
+ GET / 200 in 76ms (compile: 2ms, render: 74ms)
+ GET / 200 in 276ms (compile: 60ms, render: 216ms)
+ GET / 200 in 159ms (compile: 1887µs, render: 157ms)
+ GET / 200 in 116ms (compile: 1838µs, render: 114ms)
+ GET / 200 in 73ms (compile: 2ms, render: 71ms)
+ GET / 200 in 274ms (compile: 59ms, render: 215ms)
+ GET / 200 in 158ms (compile: 2ms, render: 156ms)
+ GET / 200 in 115ms (compile: 1784µs, render: 113ms)
+ GET / 200 in 73ms (compile: 2ms, render: 71ms)
+ GET / 200 in 324ms (compile: 59ms, render: 265ms)
+ GET / 200 in 207ms (compile: 3ms, render: 204ms)
+ GET / 200 in 140ms (compile: 1937µs, render: 138ms)
+ GET / 200 in 87ms (compile: 4ms, render: 84ms)
+ GET / 200 in 309ms (compile: 64ms, render: 245ms)
+ GET / 200 in 188ms (compile: 2ms, render: 185ms)
+ GET / 200 in 123ms (compile: 1820µs, render: 121ms)
+ GET / 200 in 78ms (compile: 1913µs, render: 76ms)
+ GET /contact 200 in 104ms (compile: 75ms, render: 29ms)
+ GET / 200 in 1015ms (compile: 3ms, render: 1012ms)
+ GET / 200 in 377ms (compile: 8ms, render: 369ms)
+ GET /hl7-integration-engine 200 in 116ms (compile: 77ms, generate-params: 7ms, render: 39ms)
+ GET /resources 200 in 542ms (compile: 74ms, render: 469ms)
